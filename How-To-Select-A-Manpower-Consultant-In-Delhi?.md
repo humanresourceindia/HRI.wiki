@@ -16,9 +16,9 @@ We at Human Resource India have a variety of services such as resume writing ser
 
 **Screening-** A consultancy's job is not only to act as a medium between organizations and job seekers, but it should also be able to make the employer's work easy by screening the potential employees based on the client's needs. 
 
-**Timely Results-**It is understood that the recruitment process is time-consuming. A manpower consultancy must be able to reduce this pressure for the employers by giving fast and efficient results.
+**Timely Results-** It is understood that the recruitment process is time-consuming. A manpower consultancy must be able to reduce this pressure for the employers by giving fast and efficient results.
 
-**Retention of employees-**A manpower consultancy must make sure to select candidates which are hard-working and trustworthy. There is no use of going through a long hiring process if the employee will quit in a short period of time. Hence the agency should make sure that both the company and the employee are satisfied with the decision.
+**Retention of employees-** A manpower consultancy must make sure to select candidates which are hard-working and trustworthy. There is no use of going through a long hiring process if the employee will quit in a short period of time. Hence the agency should make sure that both the company and the employee are satisfied with the decision.
 
 We at Human Resource India, have a huge network of candidates in every field and on an average we take seven days to fill a vacancy. Our excellent results with our clients have made us the **[best manpower consultancy in Delhi](http://humanresourceindia.com/services/manpower-recruitment-service/)**.
 
