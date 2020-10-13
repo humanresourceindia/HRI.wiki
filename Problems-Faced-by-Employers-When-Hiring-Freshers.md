@@ -20,6 +20,6 @@ There isn't much difference in the cost incurred in hiring a fresher and an expe
 
 Newly graduated freshers have never had exposure to working in an organization or a professional framework. Consequently, under normal circumstances, they might have never faced any issue of working under the guidance of someone. Therefore, while recruiting a fresh graduate, the most challenging task for an employer is assessing the lack of compatibility in these applicants as a faulty hire could disturb the environment at the workplace.
 
-**Adjustment **
+**Adjustment**
 
 Sometimes, it is hard for newly graduated candidates to transform from their relaxed college life attitude to organized workplace ethics. It is commonly found that even though these freshers promise dedication and effective service throughout, they have lack of composure and patience when it comes to giving results. These young individuals are often in a rush to get success, and their lack of sufficient skills makes it challenging for employers to hire fresh graduates.
