@@ -3,7 +3,7 @@ Nowadays, many organizations find it better to outsource recruitment services to
 
 **Time**
 
-A [placement consultant in Delhi](http://www.humanresourceindia.com/employer/) has expertise in the field of recruitment and has full knowledge about the dynamics of the market. Therefore, it is in a better position to find the ideal employee in the least possible time. These consultants have a huge database, and they are in close contact with job seekers. This allows the staffing agencies to find the perfect match for the organization in no time. 
+A **[placement consultant in Delhi](http://www.humanresourceindia.com/employer/)** has expertise in the field of recruitment and has full knowledge about the dynamics of the market. Therefore, it is in a better position to find the ideal employee in the least possible time. These consultants have a huge database, and they are in close contact with job seekers. This allows the staffing agencies to find the perfect match for the organization in no time. 
 
 **Cost**
 
